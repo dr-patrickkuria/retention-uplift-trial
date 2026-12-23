@@ -1,0 +1,9 @@
+{
+  "customers": 60000,
+  "needed_per_arm_for_1pt": 15973,
+  "churn_drop": 0.0196,
+  "ci_low": 0.0146,
+  "ci_high": 0.0245,
+  "gain_top40_uplift": 1.005,
+  "gain_top40_risk": 0.403
+}
